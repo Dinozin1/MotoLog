@@ -23,7 +23,7 @@ export default function App() {
             headerTitleStyle: { fontWeight: '700' },
           }}
         >
-          <Stack.Screen name="Home" component={HomeScreen} options={{ title: 'RideHub' }} />
+          <Stack.Screen name="Home" component={HomeScreen} options={{ title: 'MotoLog' }} />
           <Stack.Screen name="Lista" component={ListaScreen} options={{ title: 'Voltas' }} />
           <Stack.Screen name="Detalhe" component={DetalheScreen} options={{ title: 'Detalhe' }} />
           <Stack.Screen name="Formulario" component={FormularioScreen} options={{ title: 'Volta' }} />

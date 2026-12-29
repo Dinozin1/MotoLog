@@ -26,7 +26,7 @@ export function HomeScreen({ navigation }: Props) {
 
   return (
     <ScrollView style={styles.container} contentContainerStyle={{ padding: espacos.md }}>
-      <Text style={styles.titulo}>🏍️ RideHub</Text>
+      <Text style={styles.titulo}>MotoLog</Text>
       <Text style={styles.sub}>O teu hub de voltas de mota</Text>
 
       <View style={styles.grelha}>

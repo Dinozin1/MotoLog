@@ -11,7 +11,7 @@ type PasseiosCtx = {
 
 const PasseiosContext = createContext<PasseiosCtx | undefined>(undefined);
 
-// Dados de exemplo (não ficam guardados quando a app fecha)
+// Dados de exemplo
 const INICIAIS: Passeio[] = [
   { id: '1', nome: 'Serra da Arrábida', distanciaKm: 85, nivel: 'Médio', estado: 'Feita', notas: 'Estrada com muitas curvas.' },
   { id: '2', nome: 'Marginal Cascais', distanciaKm: 60, nivel: 'Fácil', estado: 'Feita', notas: '' },
