@@ -29,7 +29,7 @@ export function FormularioScreen({ route, navigation }: Props) {
 
   const guardar = () => {
     const novosErros: typeof erros = {};
-    const km = Number(distancia.replace(',', '.'));
+    const km = Number(distancia.replace(',', '.')); // converte o texto em número
 
     if (nome.trim().length < 3) novosErros.nome = 'O nome deve ter pelo menos 3 caracteres';
     if (distancia.trim() === '' || isNaN(km) || km <= 0) novosErros.distancia = 'Indica uma distância maior que 0';
